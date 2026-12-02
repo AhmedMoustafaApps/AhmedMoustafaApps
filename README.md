@@ -36,7 +36,7 @@ I build cross-platform apps (Android, iOS, macOS, Windows) with Flutter and opti
 ## GitHub stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedMoustafaApps&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AhmedMoustafaApps&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Top languages" />
 </p>
 
 ## Connect
