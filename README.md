@@ -25,7 +25,7 @@ I build cross-platform apps (Android, iOS, macOS, Windows) with Flutter and opti
 
 | Project | What it is |
 | :-- | :-- |
-| [App Builder](https://github.com/AhmedMoustafaApps/app-builder) | Arabic no-code mobile app builder (Android and iOS builds via GitHub Actions), [live demo](https://ahmedmoustafaapps.github.io/app-builder/) |
+| App Builder | Arabic no-code mobile app builder (Android and iOS builds via GitHub Actions), [live demo](https://app-builder-2ij.pages.dev/) |
 | [Quran App](https://github.com/AhmedMoustafaApps/quran-app) | Flutter web and mobile Quran app, [live demo](https://ahmedmoustafaapps.github.io/quran-app/) |
 | [qb-vehiclekeys-1](https://github.com/AhmedMoustafaApps/qb-vehiclekeys-1) | Vehicle keys system for QB-Core |
 | [qb-diving](https://github.com/AhmedMoustafaApps/qb-diving) | Diving with oxygen and sound system |
