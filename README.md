@@ -1,5 +1,7 @@
 # Ahmed Moustafa
 
+[Download my CV (PDF)](https://github.com/AhmedMoustafaApps/AhmedMoustafaApps/blob/main/Ahmed_Moustafa_CV.pdf)
+
 **Full-stack developer | Flutter apps | FiveM & RedM scripting**
 
 I build cross-platform apps (Android, iOS, macOS, Windows) with Flutter and optimized multiplayer game server resources with Lua.
